@@ -9,6 +9,9 @@ from src.economic_data import (
     get_unemployment
 )
 
+from src.rbi_live import get_live_rbi_rates_df
+
+
 # Output directory
 OUTPUT_DIR = Path("data/processed")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -34,8 +37,15 @@ def save_dataset(name, loader, source):
 
         # Identify latest observation
         date_column = next(
-            (col for col in ["Date", "Month", "Year"]
-             if col in df.columns),
+            (
+                col for col in [
+                    "Date",
+                    "Month",
+                    "Year",
+                    "Retrieved At"
+                ]
+                if col in df.columns
+            ),
             None
         )
 
@@ -108,6 +118,11 @@ def update_all_data():
             "unemployment",
             get_unemployment,
             "MoSPI PLFS Excel"
+        ),
+        (
+            "rbi_live_rates",
+            get_live_rbi_rates_df,
+            "RBI Official Homepage"
         )
     ]
 
