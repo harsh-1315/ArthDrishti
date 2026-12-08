@@ -1,0 +1,5 @@
+Dataset,Source,Updated At (UTC),Latest Observation,Number of Records,Status
+gdp_growth,World Bank API,2026-12-08T17:35:27.973027+00:00,2025,65,Success
+inflation,World Bank API,2026-12-08T17:35:28.288606+00:00,2025,66,Success
+repo_rate,RBI DBIE Excel,2026-12-08T17:35:28.533039+00:00,2026-12-04 00:00:00,77,Success
+unemployment,MoSPI PLFS Excel,2026-12-08T17:35:28.550749+00:00,2026-10-01 00:00:00,19,Success
