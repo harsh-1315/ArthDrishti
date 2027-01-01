@@ -136,3 +136,8 @@ inflation,World Bank API,2026-12-31T09:43:42.932186+00:00,2025,66,Success
 repo_rate,RBI DBIE Excel,2026-12-31T09:43:43.025480+00:00,2026-12-04 00:00:00,77,Success
 unemployment,MoSPI PLFS Excel,2026-12-31T09:43:43.040906+00:00,2026-10-01 00:00:00,19,Success
 rbi_live_rates,RBI Official Homepage,2026-12-31T09:43:44.674958+00:00,2026-12-31T09:43:44.671308+00:00,1,Success
+gdp_growth,World Bank API,2027-01-01T10:01:55.581536+00:00,2025,65,Success
+inflation,World Bank API,2027-01-01T10:01:55.632432+00:00,2025,66,Success
+repo_rate,RBI DBIE Excel,2027-01-01T10:01:55.772531+00:00,2026-12-04 00:00:00,77,Success
+unemployment,MoSPI PLFS Excel,2027-01-01T10:01:55.794614+00:00,2026-10-01 00:00:00,19,Success
+rbi_live_rates,RBI Official Homepage,2027-01-01T10:01:57.070264+00:00,Unavailable,0,"Failed: Missing RBI rates: ['Bank Rate (%)', 'MSF Rate (%)', 'Repo Rate (%)', 'SDF Rate (%)']"
